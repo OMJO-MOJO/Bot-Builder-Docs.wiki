@@ -1,4 +1,3 @@
-# Get Started
 Below is a step-by-step on how to create the bot builder.
 
 ## File Structure
