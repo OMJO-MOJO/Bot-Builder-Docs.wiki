@@ -5,7 +5,9 @@
 Build A Bot is a free discord bot maker where users create their custom bot for their server.
 Build A Bot makes use of the Bot Builder to manage all the heavy work when making a bot.
 
-The Bot Builder manages tokens, feature selection, usernames and avatars for the user's bot and does so much more.
+The Bot Builder manages tokens, feature selection, usernames, and avatars for the user's bot and does so much more.
+
+Join the [Discord Server](https://discord.com/invite/weG4q5KUTt) to see a live demo of it working.
 
 
 
