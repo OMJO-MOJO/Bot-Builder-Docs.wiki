@@ -1,13 +1,24 @@
 Below is a step-by-step on how to create the bot builder.
 
 ## File Structure
-You will need to set up some folders and files before we start, below is the file structure:
+You will need to set up some folders and files before we start, below is the recommended file structure:
 ```
-
+📦src
+ ┣ 📂bots
+ ┃ ┗ 📂template
+ ┃ ┃ ┣ 📜config.json
+ ┃ ┃ ┗ 📜index.js
+ ┣ 📂util
+ ┃ ┗ 📜tokens.txt
+ ┗ 📜index.js
 ```
+The file structure is obviously flexible and you can make your own structure but you must have at least of the 3 items below:
+- A bots folder
+- A template bot folder in the bots folder
+- A token.txt file
 
 ## Declaration
-We need to declare a few things before we can start using the Bot Builder, below is an example on setting up the Bot Builder for your main discord bot.
+We need to declare a few things before we can start using the Bot Builder, below is an example of setting up the Bot Builder for your main discord bot.
 ``` js
 // Import the package
 const { Client, IntentsBitField, Partials } = require("discord.js");
