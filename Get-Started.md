@@ -1,7 +1,10 @@
 Below is a step-by-step on how to create the bot builder.
 
 ## File Structure
-wip
+You will need to set up some folders and files before we start, below is the file structure:
+```
+
+```
 
 ## Declaration
 We need to declare a few things before we can start using the Bot Builder, below is an example on setting up the Bot Builder for your main discord bot.
