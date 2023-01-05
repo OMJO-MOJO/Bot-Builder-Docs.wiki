@@ -1,6 +1,6 @@
 Below is a step-by-step on how to create the bot builder.
 
-## File Structure
+# File Structure
 You will need to set up some folders and files before we start, below is the recommended file structure:
 ```
 📦src
@@ -17,7 +17,7 @@ The file structure is obviously flexible and you can make your own structure but
 - A template bot folder in the bots folder
 - A token.txt file
 
-## Declaration
+# Starting the Project
 We need to declare a few things before we can start using the Bot Builder, below is an example of setting up the Bot Builder for your main discord bot.
 ``` js
 // Import the package
