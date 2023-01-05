@@ -1,3 +1,9 @@
+# Get Started
+Below is a step-by-step on how to create the bot builder.
+
+## File Structure
+wip
+
 ## Declaration
 We need to declare a few things before we can start using the Bot Builder, below is an example on setting up the Bot Builder for your main discord bot.
 ``` js
@@ -13,13 +19,40 @@ const client = new Client({
 
 // Create the Bot Builder
 const BotBuilder = new BotBuilder({
-   client: client, // required
-   botsPath: "./bots", // required
-   tokensPath: "./tokens.txt", // required
-   features: ["music"], // optional
-   logChannelId: "12345", // optional;
+   client: client,
+   botsPath: "./bots",
+   tokensPath: "./tokens.txt",
+   features: ["music"],
+   logChannelId: "12345",
 });
 
 client.login(config.token)
 ```
-> The features in the Bot Builder options is the list of available features to select from.
+> The features in the Bot Builder options are the list of available features to select from.
+
+## Bot Builder Options
+You need to pass a few options through the bot builder in order for it to understand what's going on. Below you can find a detailed description of each option.
+``` js
+const BotBuilder = new BotBuilder({
+
+   // Required
+   client: client,
+
+   // Required
+   // Bots path is the directory where you are going to store all the users' bots
+   botsPath: "./bots",
+
+   // Required
+   // Tokens path is the directory where you are storing all the available tokens for new bots
+   tokensPath: "./tokens.txt",
+
+   // Optional
+   // The features are a list of all available features that the users can select from for their bot.
+   features: ["music"],
+
+   // Optional
+   // The log channel id is the channel id to which you want to send logging messages when users create, edit or delete their bot.
+   logChannelId: "12345",
+
+});
+```
