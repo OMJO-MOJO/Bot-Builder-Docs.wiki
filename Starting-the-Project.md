@@ -1,5 +1,5 @@
 ## Set up the project
-> The features in the Bot Builder options is the list of available features to select from.
+We need to declare a few things before we can start using the Bot Builder, below is an example on setting up the Bot Builder for your main discord bot.
 ``` js
 // Import the package
 const { Client, IntentsBitField, Partials } = require("discord.js");
@@ -22,3 +22,4 @@ const BotBuilder = new BotBuilder({
 
 client.login(config.token)
 ```
+> The features in the Bot Builder options is the list of available features to select from.
