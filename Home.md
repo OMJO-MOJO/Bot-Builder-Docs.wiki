@@ -1,32 +1,11 @@
 ![Build A Bot](https://cdn.discordapp.com/attachments/855212186041319455/1048180291614806106/BAB_Banner.png)
 # Documentation for Bot Builder
-This is still a work in progress
+> The documentation and the package are still a work in progress.
 
-## Set up the project
-> The features in the Bot Builder options is the list of available features to select from.
-``` js
-// Import the package
-const { Client, IntentsBitField, Partials } = require("discord.js");
-const BotBuilder = require("BotBuilder");
+Build A Bot is a free discord bot maker where users create their custom bot for their server.
+Build A Bot makes use of the Bot Builder to manage all the heavy work when making a bot.
 
-// Create a discord client
-const client = new Client({
-   intents: [IntentsBitField.Flags.Guilds],
-   partials: [Partials.Channel],
-});
-
-// Create the Bot Builder
-const BotBuilder = new BotBuilder({
-   client: client, // required
-   botsPath: "./bots", // required
-   tokensPath: "./tokens.txt", // required
-   features: ["music"], // optional
-   logChannelId: "12345", // optional;
-});
-
-client.login(config.token)
-```
-
+The Bot Builder manages tokens, feature selection, usernames and avatars for the user's bot and does so much more.
 
 
 
