@@ -1,4 +1,4 @@
-## Set up the project
+## Declaration
 We need to declare a few things before we can start using the Bot Builder, below is an example on setting up the Bot Builder for your main discord bot.
 ``` js
 // Import the package
