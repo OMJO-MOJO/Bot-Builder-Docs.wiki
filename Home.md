@@ -7,4 +7,6 @@ Build A Bot makes use of the Bot Builder to manage all the heavy work when makin
 
 The Bot Builder manages tokens, feature selection, usernames, and avatars for the user's bot and does so much more.
 
-Join the [Discord Server](https://discord.com/invite/weG4q5KUTt) to see a live demo of it working.
+- Join the [Discord Server](https://discord.com/invite/weG4q5KUTt) to see a live demo of it working.
+
+[Next Page](https://github.com/OMJO-MOJO/Bot-Builder-Docs/wiki/1.-Get-Started)
