@@ -1,1 +1,0 @@
-Join the [Discord Server](https://discord.com/invite/weG4q5KUTt)
